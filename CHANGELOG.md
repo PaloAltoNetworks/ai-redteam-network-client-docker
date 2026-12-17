@@ -4,7 +4,7 @@ All notable changes to this project are documented here.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
-## [Unreleased]
+## [0.4.0] - 2026-12-17
 
 ### Deprecated
 - This installer is superseded by the official Palo Alto Networks Docker Compose install (Strata Cloud Manager → AI Red Teaming → Network Channels → Docker Compose). The script now prints a deprecation warning on every run, and the README carries a migration guide. The repository will be archived after this release.
