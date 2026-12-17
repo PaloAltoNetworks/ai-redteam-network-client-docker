@@ -2088,6 +2088,8 @@ fi
 # Main dispatch
 # =============================================================================
 
+warn "Deprecated: use the official Docker Compose install (portal: AI Red Teaming > Network Channels > Docker Compose). Migration: https://github.com/PaloAltoNetworks/ai-redteam-network-client-docker#migrating-to-the-official-install"
+
 require_basics
 
 case "$MODE" in
