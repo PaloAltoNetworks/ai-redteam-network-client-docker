@@ -32,7 +32,7 @@ set -euo pipefail
 
 # --- Constants ---
 
-SCRIPT_VERSION="0.3.0"
+SCRIPT_VERSION="0.4.0"
 REGISTRY=""
 KNOWN_REGISTRIES=(
   "us|registry.ai-red-teaming.paloaltonetworks.com|Americas (US)"
@@ -2087,6 +2087,8 @@ fi
 # =============================================================================
 # Main dispatch
 # =============================================================================
+
+warn "Deprecated: use the official Docker Compose install (portal: AI Red Teaming > Network Channels > Docker Compose). Migration: https://github.com/PaloAltoNetworks/ai-redteam-network-client-docker#migrating-to-the-official-install"
 
 require_basics
 
